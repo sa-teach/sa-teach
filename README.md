@@ -44,7 +44,7 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 | [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | 10-day C# / .NET 10 practice template with CI, GitHub Flow rules, and 100-point rubric | C#, .NET 10, GitHub Actions | Teaching template |
 | [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Learning project that explains Entity Framework Core step by step | C#, EF Core | .NET 10 |
 | [**BookingLight**](https://github.com/sa-teach/BookingLight) | Starter project for students to extend and finish as a practical assignment | C#, .NET | Teaching template |
-| [**BookScan**](https://github.com/sa-teach/BookScan) | Book scanning and cataloguing application | C#, .NET 8 | Maintained |
+| [**BookScan**](https://github.com/sa-teach/BookScan) | Book scanning and cataloguing application | C#, .NET 8 | Archived |
 
 ## Tech
 
@@ -106,7 +106,7 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 | [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | Шаблон 10-дневной учебной практики на C# / .NET 10 с CI, правилами GitHub Flow и шкалой на 100 баллов | C#, .NET 10, GitHub Actions | Учебный шаблон |
 | [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Учебный проект с пошаговым разбором Entity Framework Core | C#, EF Core | .NET 10 |
 | [**BookingLight**](https://github.com/sa-teach/BookingLight) | Заготовка проекта, которую студенты дорабатывают как практическое задание | C#, .NET | Учебный шаблон |
-| [**BookScan**](https://github.com/sa-teach/BookScan) | Приложение для сканирования и каталогизации книг | C#, .NET 8 | Поддерживается |
+| [**BookScan**](https://github.com/sa-teach/BookScan) | Приложение для сканирования и каталогизации книг | C#, .NET 8 | Archived |
 
 ## Текущий фокус
 

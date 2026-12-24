@@ -2,7 +2,7 @@
   
 # Andrii Shpatovych
 
-**Software Engineering Lecturer · C# / .NET Developer · Mentor**
+**Software Engineering Lecturer · C# / .NET Developer · AI Workflows & Tech Mentor**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shpatovych/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/andrei_danilovich)
@@ -29,27 +29,27 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 
 - **C# and .NET**: language fundamentals, OOP, ASP.NET Core, .NET MAUI, WPF
 - **Data and architecture**: data storage, Entity Framework Core, design patterns, cloud technologies
-- **Software testing**: test design, ISTQB foundations, test automation (pytest)
+- **Software testing**: test design, ISTQB foundations, test automation (xUnit, NUnit)
 - **Python** fundamentals and tooling
-- **Project-based learning**: guiding student teams from idea to working product
+- **Project-based learning**: guiding student teams from idea to working product with PR-based workflows and AI-assisted development guardrails
 - **Demo-exam preparation** for specialty 09.02.07
 
 ## Featured projects
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Learning project that explains Entity Framework Core step by step | C#, EF Core | Update to .NET 10 planned |
+| [**github-delivery-engine**](https://github.com) | .NET 10 CLI for safely delivering JSON tasks from AI agents to GitHub Pull Requests | C#, .NET 10, GitHub CLI | 🚧 In progress (v1.1) |
+| [**copilot-agent-lab**](https://github.com) | Hands-on lab for AI agents, MCP, and 4D task definition | C#, .NET 10, MCP | Lab / Active |
+| [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Learning project that explains Entity Framework Core step by step | C#, EF Core | .NET 10 |
 | [**BookingLight**](https://github.com/sa-teach/BookingLight) | Starter project for students to extend and finish as a practical assignment | C#, .NET | Teaching template |
 | [**SmartCafe**](https://github.com/sa-teach/SmartCafe) | QR-code based service for cafés | C#, .NET | 🚧 In progress |
 | [**BookScan**](https://github.com/sa-teach/BookScan) | Book scanning and cataloguing application | C#, .NET 8 | Maintained |
-| [**WpfAuth**](https://github.com/sa-teach/WpfAuth) | WPF authentication sample used for demo-exam preparation | C#, WPF | Teaching material |
-
-<!-- TODO: add a sixth pin after cleanup (ASP.Modules or the updated EF Core project). -->
 
 ## Tech
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6B7280?style=flat-square)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -60,15 +60,16 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
-## Currently learning
+## Current focus
 
+- **AI-assisted development & MCP workflows**: Copilot/Claude integration, 4D contracts, and guardrails against AI overengineering in education
+- **Automated PR pipelines & GitHub Actions** for validating student and team repositories
+- **.NET 10 & C#**: developing curricula and practical tools
 - **F#** and functional programming on .NET
-- Migrating my course materials to **.NET 10**
-- **GitHub Classroom** and pull-request based workflows for student projects
-- Test strategy for larger systems
 
 ## Certifications
 
+- Anthropic — AI Fluency: Framework and Foundations (Dec 2026)
 - [ISTQB Certified Tester, Foundation Level (CTFL v18)](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Feprofessional.bcs.org%2FPortal%2FeCertCheck&urlhash=RWo7&mt=etTZlHLUXAws6bm9zoRLpbIiq-Jf8NjHPTAGNEPUHLUCfQfAvukE0eZc3c3cprRDAgUAh1zXFFkh2Z19z1smcSUpkv_M78b3G3mKg8Tfc192c5pAawM3Vc57ytQUpI3uD5r78FggB_a8v6KDZAlkuTowCwHfv8-o8VVNQSFzEAHspyCU9e3bFd2wNuU&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
 - [Microsoft Azure certification - Administration Essential Training](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
 - [LambdaTest Test Automation ](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
@@ -90,30 +91,32 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 
 - **C# и .NET**: основы языка, ООП, ASP.NET Core, .NET MAUI, WPF
 - **Данные и архитектура**: хранение данных, Entity Framework Core, паттерны проектирования, облачные технологии
-- **Тестирование ПО**: проектирование тестов, основы ISTQB, автоматизация (pytest, xUnit, NUnit)
+- **Тестирование ПО**: проектирование тестов, основы ISTQB, автоматизация (xUnit, NUnit)
 - **Python**: основы и инструменты
-- **Проектное обучение**: веду студенческие команды от идеи до работающего продукта
+- **Проектное обучение**: веду студенческие команды от идеи до работающего продукта с PR-процессами и ограничителями AI-разработки
 - **Подготовка к демо-экзамену** по специальности 09.02.07
 
 ## Избранные проекты
 
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
-| [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Учебный проект с пошаговым разбором Entity Framework Core | C#, EF Core | Планируется обновление до .NET 10 |
+| [**github-delivery-engine**](https://github.com) | CLI-утилита на .NET 10 для безопасной доставки JSON-задач от ИИ-агентов в GitHub Pull Requests | C#, .NET 10, GitHub CLI | 🚧 В разработке (v1.1) |
+| [**copilot-agent-lab**](https://github.com) | Практический стенд по работе с AI-агентами, MCP и 4D-постановкой задач | C#, .NET 10, MCP | Учебный стенд |
+| [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Учебный проект с пошаговым разбором Entity Framework Core | C#, EF Core | .NET 10 |
 | [**BookingLight**](https://github.com/sa-teach/BookingLight) | Заготовка проекта, которую студенты дорабатывают как практическое задание | C#, .NET | Учебный шаблон |
 | [**SmartCafe**](https://github.com/sa-teach/SmartCafe) | Сервис для кафе на основе QR-кодов | C#, .NET | 🚧 В разработке |
 | [**BookScan**](https://github.com/sa-teach/BookScan) | Приложение для сканирования и каталогизации книг | C#, .NET 8 | Поддерживается |
-| [**WpfAuth**](https://github.com/sa-teach/WpfAuth) | Пример авторизации на WPF для подготовки к демо-экзамену | C#, WPF | Учебный материал |
 
-## Сейчас изучаю
+## Текущий фокус
 
+- **AI-assisted development и MCP workflows**: интеграция Copilot/Claude, 4D-контракты и защита от AI-оверинжиниринга в обучении
+- **Автоматизированные PR-пайплайны и GitHub Actions** для проверки студенческих и командных репозиториев
+- **.NET 10 и C#**: развитие учебных программ и прикладных инструментов
 - **F#** и функциональное программирование на .NET
-- Перенос своих курсов на **.NET 10**
-- **GitHub Classroom** и работу через pull request для студенческих проектов
-- Тестовые стратегии для больших систем
 
 ## Сертификаты
 
+- Anthropic — AI Fluency: Framework and Foundations (Dec 2026)
 - ISTQB Certified Tester, Foundation Level (CTFL v18)
 - Сертификация Microsoft Azure
 - LambdaTest Test Automation Professional

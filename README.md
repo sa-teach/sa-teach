@@ -21,18 +21,19 @@
 
 ## About
 
-I teach software engineering at **ITHub College** (Moscow) and build things on the side. I have been writing code since 2012 (freelance), professionally since 2018, and teaching for 8+ years. Before moving into teaching I worked as a software engineer in a mathematical development department.
+I teach software engineering at **ITHub College** (Moscow) and build developer tools and independent software products. With over 12 years of coding experience (since 2012) and 8+ years in IT education, I previously worked as a software engineer in a mathematical development department before focusing on teaching and product engineering.
 
-My work today is a mix of three things: **teaching** (C#/.NET, testing, project work), **authoring course materials**, and **mentoring** students through real projects. I am also working on my own products, and a company of my own is on the long-term roadmap.
+My current work combines three areas: **teaching** (C#/.NET, software testing, architecture), **authoring technical curricula**, and **mentoring** student teams through full-cycle product development.
 
 ## What I teach
 
-- **C# and .NET**: language fundamentals, OOP, ASP.NET Core, .NET MAUI, WPF
-- **Data and architecture**: data storage, Entity Framework Core, design patterns, cloud technologies
+- **C# and .NET 10**: language fundamentals, OOP, ASP.NET Core (Minimal APIs), Entity Framework Core, .NET MAUI, WPF
+- **Architecture & Cloud**: data storage, design patterns, microservices, and cloud infrastructure
 - **Software testing**: test design, ISTQB foundations, test automation (xUnit, NUnit)
-- **Python** fundamentals and tooling
-- **Project-based learning**: guiding student teams from idea to working product with PR-based workflows and AI-assisted development guardrails
-- **Demo-exam preparation** for specialty 09.02.07
+- **Python**: core language and automation tooling
+- **Engineering workflows**: guiding student teams from idea to production using GitHub Flow, PR reviews, and AI-assisted development guardrails
+- **Capstone assessment**: preparing students for final practical software engineering exams
+
 
 ## Featured projects
 
@@ -69,7 +70,7 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 
 ## Certifications
 
-- Anthropic — AI Fluency: Framework and Foundations (Dec 2026)
+- [Anthropic — AI Fluency: Framework and Foundations (Dec 2026)](https://academy.claude.com/verify/9fa6beeff937acf623c16e8c575fabe8)
 - [ISTQB Certified Tester, Foundation Level (CTFL v18)](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Feprofessional.bcs.org%2FPortal%2FeCertCheck&urlhash=RWo7&mt=etTZlHLUXAws6bm9zoRLpbIiq-Jf8NjHPTAGNEPUHLUCfQfAvukE0eZc3c3cprRDAgUAh1zXFFkh2Z19z1smcSUpkv_M78b3G3mKg8Tfc192c5pAawM3Vc57ytQUpI3uD5r78FggB_a8v6KDZAlkuTowCwHfv8-o8VVNQSFzEAHspyCU9e3bFd2wNuU&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
 - [Microsoft Azure certification - Administration Essential Training](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
 - [LambdaTest Test Automation ](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
@@ -81,20 +82,20 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 <details>
 <summary id="russian-version"><b>Русская версия</b></summary>
 
+
 ## Обо мне
 
-Преподаю разработку программного обеспечения в **ITHub College** (Москва) и параллельно делаю свои проекты. Пишу код с 2012 года (фриланс), профессионально с 2018-го. Преподаю более 8 лет. До преподавания работал инженером-программистом в отделе математической разработки.
-
-Сейчас моя работа состоит из трёх частей: **преподавание** (C#/.NET, тестирование, проектная деятельность), **авторские учебные материалы** и **менторство** студентов на реальных проектах. Параллельно развиваю собственные продукты, а своя компания остаётся в долгосрочных планах.
+Преподаю разработку программного обеспечения в ITHub College (Москва) и создаю собственные инструменты для разработчиков и программные продукты. Пишу код более 12 лет (с 2012 года), из них более 6 лет преподаю в IT-образовании. До перехода в преподавание работал инженером-программистом в отделе математической разработки.
+Сейчас моя работа объединяет три направления: преподавание (C#/.NET, тестирование, архитектура), разработку авторских учебных программ и менторство студенческих команд на полном цикле создания продуктов.
 
 ## Чему я учу
 
-- **C# и .NET**: основы языка, ООП, ASP.NET Core, .NET MAUI, WPF
-- **Данные и архитектура**: хранение данных, Entity Framework Core, паттерны проектирования, облачные технологии
-- **Тестирование ПО**: проектирование тестов, основы ISTQB, автоматизация (xUnit, NUnit)
-- **Python**: основы и инструменты
-- **Проектное обучение**: веду студенческие команды от идеи до работающего продукта с PR-процессами и ограничителями AI-разработки
-- **Подготовка к демо-экзамену** по специальности 09.02.07
+• C# и .NET 10: язык программирования C#, ООП, ASP.NET Core (Minimal APIs), Entity Framework Core, .NET MAUI, WPF
+• Архитектура и облака: хранение данных, паттерны проектирования, микросервисы и облачная инфраструктура (Cloud infrastructure)
+• Тестирование ПО: тест-дизайн, основы ISTQB, автоматизация тестирования (xUnit, NUnit)
+• Python: базовый синтаксис и инструменты автоматизации
+• Инженерные практики: ведение студенческих команд от идеи до продакшена с использованием GitHub Flow, код-ревью и правил безопасной работы с ИИ (AI-assisted development guardrails)
+• Итоговая аттестация: подготовка студентов к демонстрационному экзамену по специальности 09.02.07
 
 ## Избранные проекты
 
@@ -116,11 +117,13 @@ My work today is a mix of three things: **teaching** (C#/.NET, testing, project 
 
 ## Сертификаты
 
-- Anthropic — AI Fluency: Framework and Foundations (Dec 2026)
-- ISTQB Certified Tester, Foundation Level (CTFL v18)
-- Сертификация Microsoft Azure
-- LambdaTest Test Automation Professional
-- EF SET English Certificate - C1
+- [Anthropic — AI Fluency: Framework and Foundations (Dec 2026)](https://academy.claude.com/verify/9fa6beeff937acf623c16e8c575fabe8)
+- [ISTQB Certified Tester, Foundation Level (CTFL v18)](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Feprofessional.bcs.org%2FPortal%2FeCertCheck&urlhash=RWo7&mt=etTZlHLUXAws6bm9zoRLpbIiq-Jf8NjHPTAGNEPUHLUCfQfAvukE0eZc3c3cprRDAgUAh1zXFFkh2Z19z1smcSUpkv_M78b3G3mKg8Tfc192c5pAawM3Vc57ytQUpI3uD5r78FggB_a8v6KDZAlkuTowCwHfv8-o8VVNQSFzEAHspyCU9e3bFd2wNuU&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
+- [Microsoft Azure certification - Administration Essential Training](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
+- [LambdaTest Test Automation ](https://www.linkedin.com/learning/certificates/180247ed6b17113b3a03c9b6ef2fe84786cb470546ce48e2fb1ff4e8e30eba0f/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
+- [EF SET English Certificate - C1](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.efset.org%2Fcert%2FGWqXCz&urlhash=ZgCC&mt=rEN7jnr7WxJWegA0xlxPLecOltE3SJMeY8TjluS0Tq_uxEAx-mUGx_Xh4m6KxZPftrEuYKXUONugNuLT6T-b6HZ1-AJMj5-SZkmcwi9nwz9Y-H7SzVkn6y5c44iaSJ0aNXn0G32tH5rfHcijv8xLMYm6ynCVG7MaQXuMgTeuLwh2bKUnLCDVkJqHOUs&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3B6o4olrd6SFyrAkOmoGPQhQ%3D%3D)
+
+---
 
 ## Контакты
 

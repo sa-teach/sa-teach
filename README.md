@@ -55,11 +55,11 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+
 
 ## Current focus
 
@@ -90,12 +90,13 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 
 ## Чему я учу
 
-• C# и .NET 10: язык программирования C#, ООП, ASP.NET Core (Minimal APIs), Entity Framework Core, .NET MAUI, WPF
-• Архитектура и облака: хранение данных, паттерны проектирования, микросервисы и облачная инфраструктура (Cloud infrastructure)
-• Тестирование ПО: тест-дизайн, основы ISTQB, автоматизация тестирования (xUnit, NUnit)
-• Python: базовый синтаксис и инструменты автоматизации
-• Инженерные практики: ведение студенческих команд от идеи до продакшена с использованием GitHub Flow, код-ревью и правил безопасной работы с ИИ (AI-assisted development guardrails)
-• Итоговая аттестация: подготовка студентов к демонстрационному экзамену по специальности 09.02.07
+
+- C# и .NET 10: язык программирования C#, ООП, ASP.NET Core (Minimal APIs), Entity Framework Core, .NET MAUI, WPF
+- Архитектура и облака: хранение данных, паттерны проектирования, микросервисы и облачная инфраструктура (Cloud infrastructure)
+- Тестирование ПО: тест-дизайн, основы ISTQB, автоматизация тестирования (xUnit, NUnit)
+- Python: базовый синтаксис и инструменты автоматизации
+- Инженерные практики: ведение студенческих команд от идеи до продакшена с использованием GitHub Flow, код-ревью и правил безопасной работы с ИИ (AI-assisted development guardrails)
+- Итоговая аттестация: подготовка студентов к демонстрационному экзамену по специальности 09.02.07
 
 ## Избранные проекты
 

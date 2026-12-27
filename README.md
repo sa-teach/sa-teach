@@ -41,9 +41,9 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 |---|---|---|---|
 | [**github-delivery-engine**](https://github.com) | .NET 10 CLI for safely delivering JSON tasks from AI agents to GitHub Pull Requests | C#, .NET 10, GitHub CLI | 🚧 In progress (v1.1) |
 | [**copilot-agent-lab**](https://github.com) | Hands-on lab for AI agents, MCP, and 4D task definition | C#, .NET 10, MCP | Lab / Active |
-| [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | 10-day C# / .NET 10 practice template with CI, GitHub Flow rules, and 100-point rubric | C#, .NET 10, GitHub Actions | Teaching template |
+| [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | Hands-on lab template for solo or pair development with GitHub Flow, CI pipelines, and testing | C#, .NET 10, GitHub Actions, xUnit | Starter template |
 | [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Learning project that explains Entity Framework Core step by step | C#, EF Core | .NET 10 |
-| [**BookingLight**](https://github.com/sa-teach/BookingLight) | Starter project for students to extend and finish as a practical assignment | C#, .NET | Teaching template |
+| [**BookingLight**](https://github.com/sa-teach/BookingLight) | Starter project for students to extend and finish as a practical assignment | C#, .NET | Starter template |
 | [**BookScan**](https://github.com/sa-teach/BookScan) | Book scanning and cataloguing application | C#, .NET 8 | Archived |
 
 ## Tech
@@ -103,9 +103,9 @@ My current work combines three areas: **teaching** (C#/.NET, software testing, a
 |---|---|---|---|
 | [**github-delivery-engine**](https://github.com) | CLI-утилита на .NET 10 для безопасной доставки JSON-задач от ИИ-агентов в GitHub Pull Requests | C#, .NET 10, GitHub CLI | 🚧 В разработке (v1.1) |
 | [**copilot-agent-lab**](https://github.com) | Практический стенд по работе с AI-агентами, MCP и 4D-постановкой задач | C#, .NET 10, MCP | Учебный стенд |
-| [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | Шаблон 10-дневной учебной практики на C# / .NET 10 с CI, правилами GitHub Flow и шкалой на 100 баллов | C#, .NET 10, GitHub Actions | Учебный шаблон |
+| [**csharp-practice-lab**](https://github.com/sa-teach/csharp-practice-lab) | Учебный шаблон для индивидуальной и парной разработки с GitHub Flow, CI-пайплайнами и тестами | C#, .NET 10, GitHub Actions | Стартовый шаблон |
 | [**EFCoreAcademy**](https://github.com/sa-teach/EFCoreAcademy) | Учебный проект с пошаговым разбором Entity Framework Core | C#, EF Core | .NET 10 |
-| [**BookingLight**](https://github.com/sa-teach/BookingLight) | Заготовка проекта, которую студенты дорабатывают как практическое задание | C#, .NET | Учебный шаблон |
+| [**BookingLight**](https://github.com/sa-teach/BookingLight) | Заготовка проекта, которую студенты дорабатывают как практическое задание | C#, .NET | Стартовый шаблон |
 | [**BookScan**](https://github.com/sa-teach/BookScan) | Приложение для сканирования и каталогизации книг | C#, .NET 8 | Archived |
 
 ## Текущий фокус
